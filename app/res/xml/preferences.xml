@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/preference_title_display" android:key="prefs_display_category">
+        <ListPreference android:entries="@array/ColorNames" android:title="Display color" android:key="prefs_color" android:defaultValue="\#33B5E5" android:entryValues="@array/ColorValues" />
+        <Preference android:title="Background image" android:key="prefs_bg" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/preds_display_format" android:key="prefs_display_formats">
+        <CheckBoxPreference android:title="Use 24-hour format" android:key="prefs_time_format" android:defaultValue="true" android:summaryOn="13:00" android:summaryOff="1:00 pm" />
+        <ListPreference android:entries="@array/DateNames" android:title="Date format" android:key="prefs_date_format" android:defaultValue="%d/%m/%Y" android:entryValues="@array/DateValues" />
+        <CheckBoxPreference android:title="Start 12h time with zero" android:key="prefs_hour_leading_zero" android:summaryOn="04:33 PM" android:summaryOff="4:33 PM" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/prefs_display_other" android:key="preds_display_other">
+        <CheckBoxPreference android:title="Screen lock" android:key="prefs_screenlock" android:defaultValue="true" android:summaryOn="Screen will stay activated" android:summaryOff="Screen will lock as normaly" />
+    </PreferenceCategory>
+</PreferenceScreen>

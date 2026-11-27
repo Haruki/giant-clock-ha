@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelog bulletedList="true">
+
+    <changelogversion versionName="1.56" changeDate="Nov 7, 2021">
+        <changelogtext>New date formats (Sun, 7 Nov 2021, Sun Nov 7, 2021)</changelogtext>
+    </changelogversion>
+
+    <changelogversion versionName="1.55" changeDate="Dec 27, 2019">
+        <changelogtext>New date formats (Sun 3 November 2019, 3 November 2019)</changelogtext>
+        <changelogtext>Navigation bar on some devices should be black</changelogtext>
+        <changelogtext>Fixed text sizes on tall screens</changelogtext>
+    </changelogversion>
+
+    <changelogversion versionName="1.54" changeDate="Dec 29, 2018">
+        <changelogtext>Fixed alarm clock crash (might still not open on some devices)</changelogtext>
+        <changelogtext>Smaller UI fixes</changelogtext>
+        <changelogtext>Added new date format (Fri December 28, 2018)</changelogtext>
+    </changelogversion>
+
+    <changelogversion versionName="1.53" changeDate="Dec 19, 2018">
+        <changelogtext>Added option to hide date</changelogtext>
+        <changelogtext>Smaller UI fixes</changelogtext>
+        <changelogtext>Fixed time resizing issue</changelogtext>
+    </changelogversion>
+
+    <changelogversion versionName="1.52" changeDate="Apr 26, 2017">
+        <changelogtext>Fixed AM/PM bug</changelogtext>
+        <changelogtext>Added date format</changelogtext>
+    </changelogversion>
+
+    <changelogversion versionName="1.51" changeDate="Dec 11, 2016">
+        <changelogtext>Updated visuals</changelogtext>
+        <changelogtext>Menu overlay can be hidden</changelogtext>
+        <changelogtext>Recreated background picker</changelogtext>
+    </changelogversion>
+
+    <changelogversion versionName="1.00" changeDate="Oct 2, 2015">
+        <changelogtext>Added alarm clock support for more devices</changelogtext>
+        <changelogtext>24 hour time fixed (for 00:00)</changelogtext>
+        <changelogtext>Font locked to Roboto Regular</changelogtext>
+    </changelogversion>
+
+    <changelogversion versionName="0.99" changeDate="Aug 25, 2013">
+        <changelogtext>Added alarm clock support for more devices</changelogtext>
+    </changelogversion>
+
+    <changelogversion versionName="0.98" changeDate="Aug 2, 2013">
+        <changelogtext>6 new date formats</changelogtext>
+    </changelogversion>
+
+</changelog>
